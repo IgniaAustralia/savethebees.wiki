@@ -11,7 +11,7 @@ See [Readme](https://github.com/IgniaAustralia/savethebees)
 * Data lake
 * Machine learning
 
-# Connect Hive processes
+# Connect Hive lifecycle and events
 * Register/decommission device with Azure
 * Allocate/reallocate device to beekeeper
 * Install/uninstall device
