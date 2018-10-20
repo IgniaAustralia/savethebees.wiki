@@ -17,4 +17,4 @@ See [Readme](https://github.com/IgniaAustralia/savethebees)
 * [Install](https://github.com/IgniaAustralia/savethebees/wiki/install-process)/uninstall device
 * Change [hive status](https://github.com/IgniaAustralia/savethebees/wiki/change-hive-status-process)
 * Record [hive event](https://github.com/IgniaAustralia/savethebees/wiki/hive-event-process)
-* Receive [hive notification]https://github.com/IgniaAustralia/savethebees/wiki/hive-notification-process)
+* Receive [hive notification](https://github.com/IgniaAustralia/savethebees/wiki/hive-notification-process)
