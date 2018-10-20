@@ -12,9 +12,9 @@ See [Readme](https://github.com/IgniaAustralia/savethebees)
 * Machine learning
 
 # Lifecycle and events
-* [Register](https://github.com/IgniaAustralia/savethebees/wiki/processes-register)/decommission device with Azure
-* [Allocate](https://github.com/IgniaAustralia/savethebees/wiki/processes-allocate)/reallocate device to beekeeper
-* [Install](https://github.com/IgniaAustralia/savethebees/wiki/processes-install)/uninstall device
-* Change [hive status](https://github.com/IgniaAustralia/savethebees/wiki/processes-change-hive-status)
-* Record [hive event](https://github.com/IgniaAustralia/savethebees/wiki/processes-hive-event)
-* Receive [hive notification]https://github.com/IgniaAustralia/savethebees/wiki/processes-hive-notification)
+* [Register](https://github.com/IgniaAustralia/savethebees/wiki/register-process)/decommission device with Azure
+* [Allocate](https://github.com/IgniaAustralia/savethebees/wiki/allocate-process)/reallocate device to beekeeper
+* [Install](https://github.com/IgniaAustralia/savethebees/wiki/install-process)/uninstall device
+* Change [hive status](https://github.com/IgniaAustralia/savethebees/wiki/change-hive-status-process)
+* Record [hive event](https://github.com/IgniaAustralia/savethebees/wiki/hive-event-process)
+* Receive [hive notification]https://github.com/IgniaAustralia/savethebees/wiki/hive-notification-process)
