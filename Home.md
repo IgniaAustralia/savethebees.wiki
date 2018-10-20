@@ -17,22 +17,22 @@ Unlike existing ad-hoc hive metering and observations the Connected Hive:
 * provides access to a large repository of near real-time data
 * supports development of advanced and novel sensors
 ---
-# Components
-* [Sensors](https://github.com/IgniaAustralia/savethebees/wiki/Sensor-component)
-* [Hive device](https://github.com/IgniaAustralia/savethebees/wiki/Hive-device-component)
-* [Edge device](https://github.com/IgniaAustralia/savethebees/wiki/edge-device-component)
-* [IoT hub](https://github.com/IgniaAustralia/savethebees/wiki/iot-hub-component)
-* [Azure stream analytics](https://github.com/IgniaAustralia/savethebees/wiki/azure-stream-analytics-component)
-* [SQL database](https://github.com/IgniaAustralia/savethebees/wiki/SQL-database-component)
-* [Data lake](https://github.com/IgniaAustralia/savethebees/wiki/data-lake-component)
-* [Machine learning](https://github.com/IgniaAustralia/savethebees/wiki/machine-learning-component)
-* [Mobile application](https://github.com/IgniaAustralia/savethebees/wiki/mobile-application-component)
-* [Web portal](https://github.com/IgniaAustralia/savethebees/wiki/web-portal-component)
+### Threats mitigated
 
-# Lifecycle and events
-* [Register](https://github.com/IgniaAustralia/savethebees/wiki/register-process)/decommission device with Azure
-* [Allocate](https://github.com/IgniaAustralia/savethebees/wiki/allocate-process)/reallocate device to beekeeper
-* [Install](https://github.com/IgniaAustralia/savethebees/wiki/install-process)/uninstall device
-* Change [hive status](https://github.com/IgniaAustralia/savethebees/wiki/change-hive-status-process)
-* Record [hive event](https://github.com/IgniaAustralia/savethebees/wiki/hive-event-process)
-* Receive [hive notification](https://github.com/IgniaAustralia/savethebees/wiki/hive-notification-process)
+Threat | Detection | Treatment 
+--- | --- | ---  
+Wax Moth infestation | Detritis on brood box floor | Move bees out of hive and destory moths (by freezing panes) then restore colony
+Small Hive Beetle infestation | Detritis on brood box floor | Move bees to new hive before colony is lost then deinfest hive 
+Vandalism  | Detritis on brood box floor after tipping over | Restore hive promptly before hive is abandoned 
+Theft | Change in location while in-production | Prompt investigation and possible tracking of hive
+
+### Opportunities
+Opportunity | Detection | Response
+--- | --- | ---
+Optimise harvesting trips | Hive weight gain reduction (peaking) | Visit hive at optimal time
+
+
+---
+# Technical overview
+
+[Connected Hive components, lifecycle and events](https://github.com/IgniaAustralia/savethebees/wiki/Connected-Hive)
