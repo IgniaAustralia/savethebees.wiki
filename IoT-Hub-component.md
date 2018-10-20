@@ -1,4 +1,5 @@
 The Connected Hive includes an IoT Hub that does the following:
 * maintains a register of hive devices
 * receives data from registered hive devices
-* stores data in SQL database and data lake
+* routes data through Azure Stream Analaytics to detect actionable insights
+* routes raw data to the data lake
