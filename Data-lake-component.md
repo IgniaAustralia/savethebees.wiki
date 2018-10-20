@@ -1,0 +1,1 @@
+The Connected Hive includes a data lake implemented as Azure blob storage. The data lake includes the raw data stream from all sensors in all hives.
