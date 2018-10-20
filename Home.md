@@ -1,5 +1,4 @@
 # Vision
-# Vision
 For beekeepers who need to manage their hives the Connectect Hive is  
 * a hive device that alerts to important events (optimal harvest, suspected disease, suspected theft)
 * a mobile app that is simple, affordable and reliable in remote operation
