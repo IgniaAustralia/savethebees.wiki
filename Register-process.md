@@ -1,0 +1,1 @@
+The register process starts when a hive device has been manufactured and finishes when the device's unique identifier is registered with Azure IoT Hub.
