@@ -4,7 +4,6 @@ See [Readme](https://github.com/IgniaAustralia/savethebees)
 # Connected Hive components
 * Sensors
 * Hive device
-fred
 * Edge device
 * IoT hub
 * Azure stream analytics
@@ -13,10 +12,9 @@ fred
 * Machine learning
 
 # Connect Hive processes
-* Register device
-* Allocate device
-* Install device
+* Register/decommission device with Azure
+* Allocate/reallocate device to beekeeper
+* Install/uninstall device
 * Change hive status
 * Record hive event
-* Uninstall device
-* Dispose of device
+* Receive hive notification
