@@ -4,4 +4,5 @@ Beekeeper logs in to portal and selects a hive
 * Beekeeper creates hive and addes to apiary. 
 * Beekeeper creates apiary if necessary
 * Beekeeper sets up hive with optional friendly name and box configuration
+
 Beekeeper adds ID code of hive device to hive
