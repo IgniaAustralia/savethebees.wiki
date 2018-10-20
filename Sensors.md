@@ -1,4 +1,4 @@
-Connected Hive includes several sensors that measure conditions inside the hive and near the hive. The sensors stream these measurements to the [hive device](https://github.com/IgniaAustralia/savethebees/wiki/hive_device). Sensors are mounting on both the internal and external components of the hive device.
+Connected Hive includes several sensors that measure conditions inside the hive and near the hive. The sensors stream these measurements to the [hive device](https://github.com/IgniaAustralia/savethebees/wiki/hive-device). Sensors are mounting on both the internal and external components of the hive device.
 
 # Design constraints
 * Power consumption
