@@ -2,7 +2,7 @@
 See [Readme](https://github.com/IgniaAustralia/savethebees)
 
 # Connected Hive components
-* Sensors
+* [Sensors](https://github.com/IgniaAustralia/savethebees/wiki/Sensors)
 * Hive device
 * Edge device
 * IoT hub
