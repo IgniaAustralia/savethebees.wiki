@@ -10,6 +10,7 @@ See [Readme](https://github.com/IgniaAustralia/savethebees)
 * [SQL database](https://github.com/IgniaAustralia/savethebees/wiki/SQL-database-component)
 * [Data lake](https://github.com/IgniaAustralia/savethebees/wiki/data-lake-component)
 * [Machine learning](https://github.com/IgniaAustralia/savethebees/wiki/machine-learning-component)
+* [Mobile application](https://github.com/IgniaAustralia/savethebees/wiki/mobile-application-component)
 
 # Lifecycle and events
 * [Register](https://github.com/IgniaAustralia/savethebees/wiki/register-process)/decommission device with Azure
