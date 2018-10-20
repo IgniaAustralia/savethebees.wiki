@@ -7,13 +7,14 @@ Connected Hive includes several sensors that measure conditions inside the hive 
 
 # Connected Hive sensors
 
-Sensor | Purpose | Mounting 
+Sensor | Purpose | Notes
 --- | --- | ---
-Internal / external temperature | x | x 
-Internal and external humidity | | 
-Detritis dector|Detection of disease and tipping
-Hive weight, brood box weight | | 
-Sound frequency signature | | 
+Internal / external temperature | Middle of brood box and external box |  
+Internal and external humidity | Middle of brood box and external box | 
+Detritis dector|Detection of disease and tipping | Measure reflectivity of bottom of broodbox
+Hive weight | Detect peak honey production | 
+Top boxes weight | Detect weight of brood box | 
+Sound frequency signature | Detect "mood" of the hive | 
 Loudness 
 
 Future sensors include
