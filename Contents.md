@@ -10,3 +10,12 @@ See [Readme](https://github.com/IgniaAustralia/savethebees)
 * SQL database
 * Data lake
 * Machine learning
+
+# Connect Hive processes
+* Register device
+* Allocate device
+* Install device
+* Change hive status
+* Record hive event
+* Uninstall device
+* Dispose of device
