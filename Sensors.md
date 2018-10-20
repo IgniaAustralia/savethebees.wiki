@@ -6,14 +6,16 @@ Connected Hive includes several sensors that measure conditions inside the hive 
 * Mounting either within or external to hive device 
 
 # Connected Hive sensors
-|Sensor|Purpose|Sampling frequency|
-|....|....|....|
-|Internal and external temperature|?|?|
-|Internal and external humidity|?|?|
-|Detritis dector|Detection of disease and tipping|
-|Total weight, brood box weight|?|
-|Sound frequency signature| |
+
+Sensor | Purpose | Mounting 
+--- | --- | ---
+Internal / external temperature | x | x 
+Internal and external humidity | | 
+Detritis dector|Detection of disease and tipping
+Hive weight, brood box weight | | 
+Sound frequency signature | | 
+Loudness 
 
 Future sensors include
-## QMP detector
-##
+* QMP detector - drop in level indicates death of queen
+* Dead larvae small detector - indicates AFB infection
