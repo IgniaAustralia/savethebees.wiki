@@ -16,5 +16,5 @@ See [Readme](https://github.com/IgniaAustralia/savethebees)
 * [Allocate](https://github.com/IgniaAustralia/savethebees/wiki/processes-allocate)/reallocate device to beekeeper
 * [Install](https://github.com/IgniaAustralia/savethebees/wiki/processes-install)/uninstall device
 * Change [hive status](https://github.com/IgniaAustralia/savethebees/wiki/processes-change-hive-status)
-* Record [hive evnet](https://github.com/IgniaAustralia/savethebees/wiki/processes-hive-event)
+* Record [hive event](https://github.com/IgniaAustralia/savethebees/wiki/processes-hive-event)
 * Receive [hive notification]https://github.com/IgniaAustralia/savethebees/wiki/processes-hive-notification)
