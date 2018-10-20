@@ -1,7 +1,7 @@
 # Vision
 See [Readme](https://github.com/IgniaAustralia/savethebees)
 
-# Connected Hive components
+# Components
 * [Sensors](https://github.com/IgniaAustralia/savethebees/wiki/Sensors)
 * Hive device
 * Edge device
@@ -11,7 +11,7 @@ See [Readme](https://github.com/IgniaAustralia/savethebees)
 * Data lake
 * Machine learning
 
-# Connect Hive lifecycle and events
+# Lifecycle and events
 * Register/decommission device with Azure
 * Allocate/reallocate device to beekeeper
 * Install/uninstall device
