@@ -3,7 +3,7 @@ See [Readme](https://github.com/IgniaAustralia/savethebees)
 
 # Components
 * [Sensors](https://github.com/IgniaAustralia/savethebees/wiki/Sensors)
-* Hive device
+* [Hive device](https://github.com/IgniaAustralia/savethebees/wiki/Hive-device)
 * Edge device
 * IoT hub
 * Azure stream analytics
