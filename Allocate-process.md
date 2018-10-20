@@ -1,0 +1,1 @@
+The allocate process starts when a manfacture allocates a hive device to a beekeeper and finishes when the beekeeper is registered in Connected Hive as the owner of the device.
