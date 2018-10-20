@@ -4,6 +4,7 @@ See [Readme](https://github.com/IgniaAustralia/savethebees)
 # Connected Hive components
 * Sensors
 * Hive device
+fred
 * Edge device
 * IoT hub
 * Azure stream analytics
