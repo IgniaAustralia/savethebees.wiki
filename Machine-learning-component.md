@@ -1,0 +1,1 @@
+The Connected Hive includes a machine learning processes that detects correlations bewteen hive events and hive data in order to automatically detect changes in hive condition.
