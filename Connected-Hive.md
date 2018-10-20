@@ -2,14 +2,14 @@
 See [Readme](https://github.com/IgniaAustralia/savethebees)
 
 # Components
-* [Sensors](https://github.com/IgniaAustralia/savethebees/wiki/Sensors)
-* [Hive device](https://github.com/IgniaAustralia/savethebees/wiki/Hive-device)
-* [Edge device]
-* [IoT hub]
-* [Azure stream analytics]
-* [SQL database]
-* [Data lake]
-* [Machine learning]
+* [Sensors](https://github.com/IgniaAustralia/savethebees/wiki/Sensor-component)
+* [Hive device](https://github.com/IgniaAustralia/savethebees/wiki/Hive-device-component)
+* [Edge device](https://github.com/IgniaAustralia/savethebees/wiki/edge-device-component)
+* [IoT hub](https://github.com/IgniaAustralia/savethebees/wiki/iot-hub-component)
+* [Azure stream analytics](https://github.com/IgniaAustralia/savethebees/wiki/azure-stream-analytics-component)
+* [SQL database](https://github.com/IgniaAustralia/savethebees/wiki/SQL-database-component)
+* [Data lake](https://github.com/IgniaAustralia/savethebees/wiki/data-lake-component)
+* [Machine learning](https://github.com/IgniaAustralia/savethebees/wiki/machine-learning-component)
 
 # Lifecycle and events
 * [Register](https://github.com/IgniaAustralia/savethebees/wiki/register-process)/decommission device with Azure
