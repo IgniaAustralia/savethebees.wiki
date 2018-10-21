@@ -42,6 +42,6 @@ Click [Connected Hive](https://github.com/IgniaAustralia/savethebees/wiki/Connec
 # 20 Oct 2018 Hack-the-bees
 
 Go here for details of:
-* [Outcome](https://github.com/IgniaAustralia/savethebees/wiki/hack-a-thon-outcome) of the hack-a-thon
-* [Backlog](https://github.com/IgniaAustralia/savethebees/wiki/hack-a-thon-backlog) tasks to be continued
-* [Design decisions](https://github.com/IgniaAustralia/savethebees/wiki/hack-a-thon-decisions) made
+* [Outcome](https://github.com/IgniaAustralia/savethebees/wiki/hack-the-bees-outcome) of the hack-a-thon
+* [Backlog](https://github.com/IgniaAustralia/savethebees/wiki/hack-the-bees-backlog) tasks to be continued
+* [Design decisions](https://github.com/IgniaAustralia/savethebees/wiki/hack-the-bees-decisions) made
