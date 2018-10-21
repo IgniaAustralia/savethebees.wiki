@@ -3,7 +3,7 @@ See [Readme](https://github.com/IgniaAustralia/savethebees)
 
 # Components
 * [Sensors](https://github.com/IgniaAustralia/savethebees/wiki/Sensor-component)
-* [Data Gateway](https://github.com/IgniaAustralia/savethebees/wiki/Hive-device-component)
+* [Data Gateway](https://github.com/IgniaAustralia/savethebees/wiki/data-gateway-component)
 * [Edge device](https://github.com/IgniaAustralia/savethebees/wiki/edge-device-component)
 * [IoT hub](https://github.com/IgniaAustralia/savethebees/wiki/iot-hub-component)
 * [Azure stream analytics](https://github.com/IgniaAustralia/savethebees/wiki/azure-stream-analytics-component)
