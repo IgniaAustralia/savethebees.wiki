@@ -11,7 +11,7 @@ Since sensors are deployed to each hives on remote sites, low battery consumptio
   - send mock data to Azure IoT Hub and seeing it landed in a Blob Storage
 
 ## TODO
-- Ideally the data should be sent to the edge device in proper format such that additional offline processing can be applied before forwarding the final data into Azure IoT Hub.
+- Ideally the data should be sent to the [edge device](https://github.com/IgniaAustralia/savethebees/wiki/Edge-device-component) in proper format such that additional offline processing can be applied before forwarding the final data into Azure IoT Hub.
 
 - However, due to technical challenge and time limitation, a temporary WebApi solution known as the Device Data Proxy ([INSERT Github LINK](https://github.com/IgniaAustralia/savethebees)) was developed as a workaround helper to send data to Azure IoT Hub.
 
