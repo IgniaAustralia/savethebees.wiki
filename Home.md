@@ -35,4 +35,13 @@ Optimise harvesting trips | Hive weight gain reduction (peaking) | Visit hive at
 ---
 # Technical overview
 
-[Connected Hive components, lifecycle and events](https://github.com/IgniaAustralia/savethebees/wiki/Connected-Hive)
+Click [Connected Hive](https://github.com/IgniaAustralia/savethebees/wiki/Connected-Hive) for overview of:
+* components
+* lifecycle and events]
+---
+# 20 Oct 2018 Hack-the-bees
+
+Go here for details of:
+* [Outcome](https://github.com/IgniaAustralia/savethebees/wiki/hack-a-thon-outcome) of the hack-a-thon
+* [Backlog](https://github.com/IgniaAustralia/savethebees/wiki/hack-a-thon-backlog) tasks to be continued
+* [Design decisions](https://github.com/IgniaAustralia/savethebees/wiki/hack-a-thon-decisions) made
