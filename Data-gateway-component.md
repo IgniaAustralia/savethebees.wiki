@@ -1,7 +1,7 @@
-The data gateway is responsible to receive radio signal (i.e. [LoRaWAN](https://www.thethingsnetwork.org/docs/lorawan/)) from sensors, extract the data and send it to the edge device using the correct protocol (i.e. MQTT). 
+The data gateway is responsible to receive radio signal (i.e. [LoRaWAN](https://www.thethingsnetwork.org/docs/lorawan/)) from sensors, extract the data and send it to the [edge device](https://github.com/IgniaAustralia/savethebees/wiki/Edge-device-component) using the correct protocol (i.e. MQTT). 
 
 ## Design Decisions
-Since sensors are deployed to each hives on remote sites, low battery consumption become an important requirement. In addition, internet connection is not guaranteed. Therefore, a radio technology known as LoRaWAN is adapted to allow wireless transmission of data to a centralised, AC-Powered LoRaWAN gateway for further processing. The gateway can then extract the data from the radio signal, package it up and forward it to the next destination (ideally an edge device) using common protocol such as HTTPs or MQTT.
+Since sensors are deployed to each hives on remote sites, low battery consumption become an important requirement. In addition, internet connection is not guaranteed. Therefore, a radio technology known as LoRaWAN is adapted to allow wireless transmission of data to a centralised, AC-Powered LoRaWAN gateway for further processing. The gateway can then extract the data from the radio signal, package it up and forward it to the next destination (ideally an [edge device](https://github.com/IgniaAustralia/savethebees/wiki/Edge-device-component)) using common protocol such as HTTPs or MQTT.
 
 ## Works Completed
 - We have configured the [Dragino LG01](http://www.dragino.com/products/lora/item/119-lg01-s.html) gateway on a wifi network with internet access.
