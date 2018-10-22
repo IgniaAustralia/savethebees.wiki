@@ -14,14 +14,11 @@ Sensor | Purpose | Notes
 --- | --- | ---
 Internal / external temperature/humidity | Middle of brood box and external box | [Device](https://www.seeedstudio.com/Grove-Temp-Humi-Barometer-Sensor-BME28-p-2653.html)  
 Detritis dector|Detection of disease and tipping | Measure reflectivity of bottom of broodbox
-Hive weight | Detect peak honey production | [Device](https://www.seeedstudio.com/Load-Sensor-p-1344.html)
-Top boxes weight | Detect weight of brood box | 
+Hive weight | Detect peak honey production | [Device](https://www.seeedstudio.com/Load-Sensor-p-1344.html) - [Tutorial](https://learn.sparkfun.com/tutorials/load-cell-amplifier-hx711-breakout-hookup-guide)
+Top boxes weight | Detect weight of brood box | [Device](https://www.seeedstudio.com/Load-Sensor-p-1344.html) - [Tutorial](https://learn.sparkfun.com/tutorials/load-cell-amplifier-hx711-breakout-hookup-guide)
 Sound frequency signature | Detect "mood" of the hive | 
 Loudness |  | [Device](https://www.seeedstudio.com/Grove-Loudness-Sensor-p-1382.html)
-GPS Lat/Long | position of the hive. Issue were found with the sensititvy of the GPS unit. It struggled working in heavy cloud and inside an enclosure |[Device](https://www.iot-store.com.au/products/lora-and-gps-shield-for-arduino-long-range-transceiver)
-Weight | not implemented as yet | [Device](https://www.seeedstudio.com/Load-Sensor-p-1344.html)  [Amplifer](https://learn.sparkfun.com/tutorials/load-cell-amplifier-hx711-breakout-hookup-guide)
-
-
+GPS Lat/Long | position of the hive. Issue were found with the sensititvy of the GPS unit. It struggled working in heavy cloud  |[Device](https://www.iot-store.com.au/products/lora-and-gps-shield-for-arduino-long-range-transceiver)
 
 
 
