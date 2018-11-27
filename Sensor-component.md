@@ -19,7 +19,7 @@ Top boxes weight | Detect weight of brood box | [Device](https://www.seeedstudio
 Sound frequency signature | Detect "mood" of the hive | 
 Loudness |  | [Device](https://www.seeedstudio.com/Grove-Loudness-Sensor-p-1382.html)
 GPS Lat/Long | position of the hive. Issue were found with the sensititvy of the GPS unit. It struggled working in heavy cloud  |[Device](https://www.iot-store.com.au/products/lora-and-gps-shield-for-arduino-long-range-transceiver)
-
+Scales | 4 load sensors connected to a load amplifier. Testing shows the scale are only accurate to about +-0.5Kg. Code requires this library: https://github.com/queuetue/Q2-HX711-Arduino-Library | [Load Cells](https://www.sparkfun.com/products/10245) [Amp](https://www.sparkfun.com/products/13879)
 
 
 Future sensors include
